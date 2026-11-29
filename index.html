@@ -4,19 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Agents x Law: December 16 Kick-off | ComputationalLaw.org</title>
-    <meta name="description" content="Hold the date: the Stanford Law CodeX AI Agents x Law kick-off is planned for December 16, 2026, 12:00–1:30 PM Pacific.">
+    <meta name="description" content="Join either half of AI Agents x Law on December 16, 2026, from 12:30 to 2:00 p.m. Pacific: the Stanford Computational Law Report relaunch and a CodeX research preview on Agent Authorization.">
 
     <!-- Open Graph / LinkedIn Preview -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="AI Agents x Law: December 16 Kick-off">
-    <meta property="og:description" content="Hold the date: the Stanford Law CodeX kick-off is planned for December 16, 2026, 12:00–1:30 PM Pacific.">
+    <meta property="og:description" content="Join either half of AI Agents x Law on December 16, 2026, from 12:30 to 2:00 p.m. Pacific: the Stanford Computational Law Report relaunch and a CodeX research preview on Agent Authorization.">
     <meta property="og:url" content="https://computationallaw.org">
     <meta property="og:site_name" content="ComputationalLaw.org">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="AI Agents x Law: December 16 Kick-off">
-    <meta name="twitter:description" content="Hold the date: the Stanford Law CodeX kick-off is planned for December 16, 2026, 12:00–1:30 PM Pacific.">
+    <meta name="twitter:description" content="Join either half of AI Agents x Law on December 16, 2026, from 12:30 to 2:00 p.m. Pacific: the Stanford Computational Law Report relaunch and a CodeX research preview on Agent Authorization.">
     <style>
         /* --- CSS VARIABLES & RESET --- */
         :root {
@@ -645,7 +645,95 @@ html{scroll-padding-top:110px}.review-banner{background:#fff4cb;color:#453600;te
     .past-events { padding-top: 28px; }
     .past-event { grid-template-columns: 1fr; }
 }
-</style></head>
+</style>    <style>
+        .date-announcement .kickoff-choices {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 24px;
+            margin-top: 14px;
+        }
+        .date-announcement .kickoff-choices a,
+        .date-announcement .kickoff-links a {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 0.2em;
+        }
+        .date-announcement .kickoff-registration {
+            align-items: center;
+            border-top: 1px solid #547086;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px 24px;
+            margin-top: 22px;
+            padding-top: 18px;
+        }
+        .date-announcement .kickoff-registration p {
+            color: #dce7ef;
+            flex: 1 1 28rem;
+            max-width: 42rem;
+        }
+        .date-announcement .kickoff-register-button {
+            align-items: center;
+            background: #fff;
+            border-radius: 4px;
+            color: #102b43;
+            display: inline-flex;
+            font-weight: 750;
+            min-height: 44px;
+            padding: 10px 18px;
+            text-decoration: none;
+        }
+        .date-announcement .kickoff-register-button:hover { background: #ffd0cf; }
+        .date-announcement .kickoff-register-button:focus-visible {
+            outline: 2px solid #ffd0cf;
+            outline-offset: 3px;
+        }
+        .date-announcement .kickoff-agenda {
+            border-top: 1px solid #547086;
+            margin-top: 26px;
+            padding-top: 20px;
+        }
+        .date-announcement .kickoff-agenda h2 {
+            border: 0;
+            color: #fff;
+            font-size: 1.6rem;
+            line-height: 1.25;
+            margin: 0 0 16px;
+            padding: 0;
+        }
+        .date-announcement .kickoff-program-part + .kickoff-program-part { margin-top: 20px; }
+        .date-announcement .kickoff-program-part h3 {
+            color: #ffd0cf;
+            font-size: 1.05rem;
+            line-height: 1.35;
+            margin: 0 0 5px;
+        }
+        .date-announcement .kickoff-part-time { color: #fff; font-weight: 700; }
+        .date-announcement .kickoff-part-summary { color: #dce7ef; margin: 6px 0 10px; max-width: 48rem; }
+        .date-announcement .kickoff-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 10px; }
+        .date-announcement .kickoff-sessions { list-style: none; margin: 0; padding: 0; }
+        .date-announcement .kickoff-session {
+            border-bottom: 1px solid #3c566c;
+            display: grid;
+            gap: 4px 18px;
+            grid-template-columns: minmax(9.5rem, max-content) minmax(0, 1fr);
+            margin: 0;
+            padding: 8px 0;
+        }
+        .date-announcement .kickoff-session-time {
+            color: #dce7ef;
+            font-size: 0.95rem;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        .date-announcement .kickoff-session-title { color: #fff; font-weight: 650; }
+        .date-announcement .kickoff-session-lead { color: #dce7ef; font-size: 0.9rem; }
+        .date-announcement .kickoff-program-note { color: #dce7ef; margin-top: 14px; }
+        @media (max-width: 580px) {
+            .date-announcement .kickoff-session { grid-template-columns: minmax(0, 1fr); }
+        }
+    </style>
+</head>
 <body>
 
     <header>
@@ -664,13 +752,106 @@ html{scroll-padding-top:110px}.review-banner{background:#fff4cb;color:#453600;te
 
 <section class="date-announcement" id="upcoming" aria-labelledby="kickoff-title">
     <div class="container">
-        <p class="date-label">HOLD THE DATE</p>
         <h1 id="kickoff-title">AI Agents x Law</h1>
-        <p class="date-intro">The Stanford Law CodeX kick-off is planned for:</p>
+        <p class="date-intro">Join the Stanford CLR publication relaunch, the Stanford Agent Authorization Research Preview, or both.</p>
         <p class="date-when">
             <time datetime="2026-12-16">Wednesday, December 16, 2026</time>
-            <span>12:00–1:30 PM Pacific</span>
+            <span>12:30–2:00 p.m. Pacific</span>
+            <span>Online via Stanford Zoom</span>
         </p>
+        <nav class="kickoff-choices" aria-label="Jump to a program section">
+            <a href="#report-relaunch">12:30 p.m. · Report relaunch and call for submissions</a>
+            <a href="#agent-authorization">1:15 p.m. · Agent Authorization research</a>
+        </nav>
+        <div class="kickoff-registration">
+            <a class="kickoff-register-button" href="https://docs.google.com/forms/d/e/1FAIpQLSeuVWdSZyVtpZUMuCodG9vUau3_2HTdRSsrbL0TkH65SYtWZQ/viewform">Register for the event</a>
+            <p>Use the form to register, indicate interest in sharing an agent authorization initiative for a possible lightning talk, and opt in for updates on the publication, the research, or both.</p>
+        </div>
+        <!-- Confirm the event splash link when available. -->
+        <section class="kickoff-agenda" aria-labelledby="kickoff-agenda-title">
+            <h2 id="kickoff-agenda-title">Agenda</h2>
+            <div class="kickoff-program-part" id="report-relaunch">
+                <h3>Stanford Computational Law Report relaunch and call for submissions</h3>
+                <p class="kickoff-part-time">12:30–1:15 p.m. Pacific</p>
+                <p class="kickoff-part-summary">Meet the new Board of Editors as the Computational Law Report relaunches at Stanford after its move from MIT. The editors will introduce the first special release on “AI Agents x Law” and call for submissions.</p>
+                <p class="kickoff-links"><a href="https://law.stanford.edu/computational-law-report/">Stanford Computational Law Report</a></p>
+                <ol class="kickoff-sessions" role="list">
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T12:30:00-08:00">12:30</time>–<time datetime="2026-12-16T12:35:00-08:00">12:35 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Introduction and overview</p>
+                            <p class="kickoff-session-lead">Dazza Greenwood</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T12:35:00-08:00">12:35</time>–<time datetime="2026-12-16T12:50:00-08:00">12:50 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Introductions and welcome</p>
+                            <p class="kickoff-session-lead">Stanford Computational Law Report editorial team</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T12:50:00-08:00">12:50</time>–<time datetime="2026-12-16T13:00:00-08:00">1:00 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Call for submissions for the AI Agents x Law special release</p>
+                            <p class="kickoff-session-lead">Joel Kaufmann, Special Release Editor</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:00:00-08:00">1:00</time>–<time datetime="2026-12-16T13:10:00-08:00">1:10 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Q&amp;A about the special release</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:10:00-08:00">1:10</time>–<time datetime="2026-12-16T13:15:00-08:00">1:15 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Computational Law Report wrap-up and next steps</p>
+                            <p class="kickoff-session-lead">Bryan Wilson</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+            <div class="kickoff-program-part" id="agent-authorization">
+                <h3>Stanford CodeX research preview on Agent Authorization</h3>
+                <p class="kickoff-part-time">1:15–2:00 p.m. Pacific</p>
+                <p class="kickoff-part-summary">Dazza Greenwood previews research on authenticated delegation to AI agents. When an agent acts for a person or organization, how can the other party verify who sent it, what it may do, and whether its authority still holds?</p>
+                <p class="kickoff-links">
+                    <a href="https://web.stanford.edu/~dazza/">Agent Authorization Research at Stanford</a>
+                    <a href="https://github.com/dazzaji/agent4whom">Research repository</a>
+                </p>
+                <ol class="kickoff-sessions" role="list">
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:15:00-08:00">1:15</time>–<time datetime="2026-12-16T13:25:00-08:00">1:25 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Research preview and overview of the deep dive on authenticated delegation to AI agents</p>
+                            <p class="kickoff-session-lead">Dazza Greenwood</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:25:00-08:00">1:25</time>–<time datetime="2026-12-16T13:40:00-08:00">1:40 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Lightning talks on related work</p>
+                            <p class="kickoff-session-lead">Researchers and practitioners working in the area</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:40:00-08:00">1:40</time>–<time datetime="2026-12-16T13:45:00-08:00">1:45 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">General discussion and Q&amp;A</p>
+                        </div>
+                    </li>
+                    <li class="kickoff-session">
+                        <span class="kickoff-session-time"><time datetime="2026-12-16T13:45:00-08:00">1:45</time>–<time datetime="2026-12-16T14:00:00-08:00">2:00 p.m.</time></span>
+                        <div>
+                            <p class="kickoff-session-title">Look ahead to early 2027 convenings and activities, culminating in an in-person workshop during Future Law Week at Stanford Law School, the week of April 1</p>
+                            <p class="kickoff-session-lead">Dazza Greenwood</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+            <p class="kickoff-program-note">Timing and program are subject to change. If we receive more lightning talk proposals than the schedule can accommodate, we may extend the event beyond 2:00 p.m. Pacific.</p>
+        </section>
     </div>
 </section>
 <section id="past-events" class="past-events" aria-labelledby="past-events-title">
