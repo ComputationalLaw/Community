@@ -2,7 +2,7 @@
 
 ## Automated and Autonomous Legal Entities
 
-When software acts on behalf of an organization, who can authorize it to make a binding agreement? The Automated and Autonomous Legal Entities (AALE) working groups explored this question in 2019.
+When software acts on behalf of an organization, who can authorize it to make a binding agreement? The Automated and Autonomous Legal Entities [(AALE) working groups](https://computationallaw.org/materials/aale-overview.html) explored this question in 2019.
 
 1. **[AALE executive summary](https://computationallaw.org/materials/aale.html)**
 
