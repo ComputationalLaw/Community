@@ -16,6 +16,14 @@ When software acts on behalf of an organization, who can authorize it to make a 
 
    Brenden C. Maher examines proposed federal AI bills and their potential implications for automated and autonomous legal entities. The report includes links to the legislative texts.
 
+## AI Agents x Law webinar, December 16, 2026
+
+1. **[What agent records prove](https://computationallaw.org/materials/What_Agent_Records_Prove_MacGuire_2026-12-16.html)**
+
+   Sean MacGuire follows one AI agent's action from the person who answers for it to a receipt anyone can check, and says what that record does not prove. It ends with two questions for lawyers. The [full record behind the talk](https://in.xchk.io/blackbox-short.html) is public.
+
+   © 2026 Sean MacGuire. Shared as the record of the talk; the page, its photos and its video are not covered by this repository's MIT License.
+
 ## Blog Posts
 
 [https://www.dazzagreenwood.com/p/when-ai-agents-conduct-transactions](https://www.dazzagreenwood.com/p/when-ai-agents-conduct-transactions)
